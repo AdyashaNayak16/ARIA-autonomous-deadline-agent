@@ -1,0 +1,6 @@
+{
+  "name": "ARIA - Autonomous Deadline Agent",
+  "description": "An autonomous dark-cockpit deadline supervisor and risk advisor. Features AI task breakdown, live risk scoring rings, panic mode mitigation plans, daily focus telemetry, and an interactive command interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
